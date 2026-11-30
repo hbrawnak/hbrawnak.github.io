@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>habib.im (hbrawnak)</title>
+    <title>Projects | Md Habibur Rahman</title>
 
     <link rel="apple-touch-icon" sizes="57x57" href="../files/favicon/apple-icon-57x57.png">
     <link rel="apple-touch-icon" sizes="57x57" href="../files/favicon/apple-icon-57x57.png">
-    <link rel="apple-touch-icon" sizes="60x60" href="f../iles/favicon/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="../files/favicon/apple-icon-60x60.png">
     <link rel="apple-touch-icon" sizes="72x72" href="../files/favicon/apple-icon-72x72.png">
     <link rel="apple-touch-icon" sizes="76x76" href="../files/favicon/apple-icon-76x76.png">
     <link rel="apple-touch-icon" sizes="114x114" href="../files/favicon/apple-icon-114x114.png">
@@ -16,15 +16,17 @@
     <link rel="icon" type="image/png" sizes="192x192" href="../files/favicon/android-icon-192x192.png">
     <link rel="icon" type="image/png" sizes="32x32" href="../files/favicon/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="96x96" href="../files/favicon/favicon-96x96.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="f../iles/favicon/favicon-16x16.png">
-    <link rel="manifest" href="files/favicon/manifest.json">
-    <meta name="msapplication-TileColor" content="#ffffff">
+    <link rel="icon" type="image/png" sizes="16x16" href="../files/favicon/favicon-16x16.png">
+    <link rel="icon" type="image/svg+xml" sizes="any" href="/files/favicon/favicon.svg">
+    <link rel="shortcut icon" href="/files/favicon/favicon.ico">
+    <link rel="manifest" href="/files/favicon/manifest.json">
+    <meta name="msapplication-TileColor" content="#111111">
     <meta name="msapplication-TileImage" content="../files/favicon/ms-icon-144x144.png">
     <meta name="theme-color" content="#ffffff">
 
 
     <meta name="description"
-          content="Habib is a backend enthusiast who is cloud and algo lover. He loves to learn new and cutting edge technologies. And there’s one last thing, I believe in technics over magic.">
+          content="Md Habibur Rahman is a Senior Software Engineer and researcher working on distributed systems, Kubernetes and machine learning for cloud computing.">
     <meta name="keywords" content="PHP, Laravel, Python, Go, Django, ML, AI, hbrawnak, habib">
     <meta name="author" content="Habibur Rahman">
     <meta property="og:image" content="https://hbrawnak.me/files/hb_img.jpg">
@@ -53,10 +55,11 @@
 
 <body>
 <header>
-    <h1><a href="/">Habibur Rahman</a></h1>
-    <h3>Software Engineer</h3>
+    <h1><a href="/">Md Habibur Rahman</a></h1>
+    <h3>Senior Software Engineer</h3>
     <ul>
         <li><a href="/">About Me</a></li>
+        <li><a href="/research">Research</a></li>
         <li><a href="/projects">Projects</a></li>
         <li><a href="/contact">Contact</a></li>
         <li><a href="https://medium.com/@hbrawnak" target="_blank">Writings</a></li>
@@ -64,44 +67,81 @@
 </header>
 
 <section id="content">
+    <h2 class="page_title">Projects</h2>
+
+    <div class="project">
+        <h2>PDF Gripper</h2>
+        <p class="meta">Personal project &middot; Feb 2026 to present</p>
+        <p class="language">Go, Docker, Caddy, GitHub Actions</p>
+        <ul>
+            <li>Built and deployed a PDF processing service that deploys on its own whenever code is merged.</li>
+            <li>Each PDF job runs in a sandboxed worker process with memory limits and rate limiting.</li>
+            <li>Wrote a DPI based image compression engine and fuzz tested the PDF parsers.</li>
+        </ul>
+    </div>
+
+    <div class="project">
+        <h2><a href="https://github.com/hbrawnak/vehicle-requisition-management-system" target="_blank">Vehicle Requisition Management System</a></h2>
+        <p class="meta">Master&rsquo;s project &middot; Jahangirnagar University &middot; Supervised by Prof. M. Shamim Kaiser</p>
+        <p class="language">PHP, PostgreSQL, Redis, RabbitMQ, Docker, Nginx, JMeter</p>
+        <ul>
+            <li>Many institutions still manage vehicle requests through paper forms and emails, which leads to delays
+                and poor record keeping. This project built a web based system that handles the full process, from
+                request to approval, invoice and payment, in one place.</li>
+            <li>Designed the database schema, approval workflow and REST API layer from scratch. Foreign key rules
+                keep data consistent across the Users, Requisitions, Invoices and Payments tables.</li>
+            <li>Added role based access for users and admins, PDF invoice generation and online payment through
+                the SSLCommerz gateway.</li>
+            <li>Used Redis for caching and sessions, and RabbitMQ to send email notifications and payment updates
+                in the background, so the main request stays fast.</li>
+            <li>Ran the system with Docker and Nginx, and tested it with unit tests, integration tests and
+                Apache JMeter under concurrent load.</li>
+        </ul>
+    </div>
+
+    <h2 class="page_title sub_title">Earlier Projects</h2>
+
     <div class="project">
         <h2><a href="https://culturize.com/" target="_blank">Culturize</a></h2>
-        <p class="language">Tech Stack: Python, Django, PostgreSQL, Redis, RabbitMQ, AWS</p>
-        <p>Culturize is an online marketplace focused on cultural products and services. I was
-            responsible for designing, developing, and deploying scalable services on AWS, ensuring
-            high performance and availability. Additionally, I developed backend APIs and collaborated
-            closely with the frontend developers and product team to deliver a seamless user experience.</p>
-
+        <p class="meta">Online marketplace &middot; Jun 2022 to Oct 2023</p>
+        <p class="language">Python, Django, PostgreSQL, Stripe, AWS</p>
+        <ul>
+            <li>Built and deployed an online marketplace for cultural products on AWS.</li>
+            <li>Built product listings, orders and user login.</li>
+            <li>Added Stripe payments with webhook handling so order status stays correct after each payment.</li>
+        </ul>
     </div>
+
     <div class="project">
         <h2><a href="https://extraanumber.com" target="_blank">ExtraaNumber</a></h2>
-        <p class="language">Tech Stack: PHP, Laravel, PostgreSQL, Redis</p>
-        <p>ExtraaNumber provides users with a second phone number for personal or business use.
-            I was responsible for developing robust APIs and integrating 3rd-party services like
-            Twilio to handle text messaging, calls, and backend server monitoring. I also developed
-            a user-friendly admin panel that enabled efficient monitoring of customer activity,
-            including monthly usage reports, call drop tracking, and other essential performance
-            metrics, ensuring seamless service delivery and enhanced operational oversight.</p>
+        <p class="meta">Second phone number service</p>
+        <p class="language">PHP, Laravel, PostgreSQL, Redis, Twilio</p>
+        <ul>
+            <li>Built the backend APIs for a service that gives users a second number for personal or business use.</li>
+            <li>Integrated Twilio for calls and text messages.</li>
+            <li>Built an admin panel with monthly usage reports and call drop tracking.</li>
+        </ul>
     </div>
+
     <div class="project">
         <h2><a href="https://www.facebook.com/ONEKKOMDOTCOM/" target="_blank">Onekkom</a></h2>
-        <p class="language">Tech Stack: Python, Django Rest, Redis, PostgreSQL, AWS</p>
-        <p>I was responsible for developing APIs for the online marketplace Onnekkom, with a focus on creating a robust
-            notification system that sends various types of emails, including transactional and promotional
-            messages. I also optimized the email delivery process to ensure high deliverability and
-            integrated third-party email services for enhanced functionality. Additionally,
-            I collaborated with the frontend team to ensure seamless communication between the backend
-            and user interfaces.</p>
+        <p class="meta">Online marketplace</p>
+        <p class="language">Python, Django REST Framework, PostgreSQL, Redis, AWS</p>
+        <ul>
+            <li>Built the marketplace APIs with Django REST Framework.</li>
+            <li>Built a notification system for transactional and promotional emails.</li>
+            <li>Improved email delivery rates by connecting third party email services.</li>
+        </ul>
     </div>
+
     <div class="project">
         <h2><a href="https://www.linkedin.com/company/pharma71/" target="_blank">Pharma71</a></h2>
-        <p class="language">Tech Stack: PHP, Laravel, MySQL, Redis, RabbitMQ, Facebook Account Kit</p>
-        <p>Pharma71 is an online medicine delivery platform serving Dhaka. I worked on backend APIs
-            to facilitate real-time delivery tracking, ensuring efficient logistics management.
-            Additionally, I developed a comprehensive admin panel for managing customer orders,
-            tracking inventory, and generating detailed reports for delivery performance. I also
-            integrated Facebook Account Kit for secure user authentication, improving the overall
-            user experience.</p>
+        <p class="meta">Medicine delivery service in Dhaka</p>
+        <p class="language">PHP, Laravel, MySQL, Redis, RabbitMQ</p>
+        <ul>
+            <li>Built APIs for live delivery tracking.</li>
+            <li>Built an admin panel for orders, stock and delivery reports.</li>
+        </ul>
     </div>
 </section>
 

@@ -1,5 +1,5 @@
 @import url('https://fonts.googleapis.com/css?family=Alice');
-@import url('https://fonts.googleapis.com/css?family=Signika:300,400');
+@import url('https://fonts.googleapis.com/css?family=Signika:300,400,600');
 
 body {
     font-family: 'Alice', serif;
@@ -130,4 +130,72 @@ footer li {
 }
 a.download {
     float: right;
+}
+
+/* Research and project detail */
+.project h2 {
+    font-size: 1.2em;
+    font-weight: 600;
+    line-height: 1.35;
+}
+.project h2 a {
+    font-size: 1em;
+}
+.meta {
+    margin-top: 6px !important;
+    font-size: 0.8em;
+    color: #555;
+}
+.project ul {
+    margin-top: 12px;
+}
+.project ul li {
+    font-family: 'Signika', sans-serif;
+    font-weight: 300;
+    list-style: disc;
+    margin: 0 0 6px 20px;
+    line-height: 1.5;
+}
+.project .language {
+    margin-top: 12px;
+}
+.results {
+    font-weight: 400 !important;
+}
+.status {
+    font-weight: 600;
+    color: #000;
+}
+.research_intro p {
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+.research_head {
+    font-family: 'Signika', sans-serif;
+    font-size: 1.1em;
+    margin: 10px 0 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #333;
+}
+.interests li {
+    line-height: 30px;
+    font-size: 0.9em;
+    margin-bottom: 0;
+}
+.interests {
+    margin-bottom: 40px;
+}
+.sub_title {
+    margin-top: 20px;
+}
+.project p a {
+    display: inline;
+    font-size: 1em;
+    font-weight: 600;
+}
+/* Skills labels: Alice has no bold weight, so use Signika */
+#skills .skill_label {
+    font-family: 'Signika', sans-serif;
+    font-weight: 600;
 }

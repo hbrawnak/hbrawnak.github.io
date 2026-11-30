@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Research | Md Habibur Rahman</title>
+
+    <link rel="apple-touch-icon" sizes="57x57" href="../files/favicon/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="57x57" href="../files/favicon/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="../files/favicon/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="../files/favicon/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="../files/favicon/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="../files/favicon/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="../files/favicon/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="../files/favicon/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="../files/favicon/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../files/favicon/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="../files/favicon/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../files/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="../files/favicon/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../files/favicon/favicon-16x16.png">
+    <link rel="icon" type="image/svg+xml" sizes="any" href="/files/favicon/favicon.svg">
+    <link rel="shortcut icon" href="/files/favicon/favicon.ico">
+    <link rel="manifest" href="/files/favicon/manifest.json">
+    <meta name="msapplication-TileColor" content="#111111">
+    <meta name="msapplication-TileImage" content="../files/favicon/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+
+
+    <meta name="description"
+          content="Md Habibur Rahman is a Senior Software Engineer and researcher working on distributed systems, Kubernetes and machine learning for cloud computing.">
+    <meta name="keywords" content="PHP, Laravel, Python, Go, Django, ML, AI, hbrawnak, habib">
+    <meta name="author" content="Habibur Rahman">
+    <meta property="og:image" content="https://hbrawnak.me/files/hb_img.jpg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/fontawesome.min.css">
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-125404170-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+
+        gtag('js', new Date());
+
+        gtag('config', 'UA-125404170-1');
+    </script>
+
+</head>
+
+<body>
+<header>
+    <h1><a href="/">Md Habibur Rahman</a></h1>
+    <h3>Senior Software Engineer</h3>
+    <ul>
+        <li><a href="/">About Me</a></li>
+        <li><a href="/research">Research</a></li>
+        <li><a href="/projects">Projects</a></li>
+        <li><a href="/contact">Contact</a></li>
+        <li><a href="https://medium.com/@hbrawnak" target="_blank">Writings</a></li>
+    </ul>
+</header>
+
+<section id="content">
+    <h2 class="page_title">Research</h2>
+
+    <div class="research_intro">
+        <p>My research connects real problems from industry with machine learning and cloud computing.
+            After many years of running production systems, I want to study how these systems can
+            predict their own load and scale before problems happen.</p>
+    </div>
+
+    <h3 class="research_head">Research Interests</h3>
+    <ul class="interests">
+        <li>&#8702; Cloud computing and distributed systems</li>
+        <li>&#8702; Machine learning for resource management in Kubernetes</li>
+        <li>&#8702; Software engineering and AI agents for requirements engineering</li>
+        <li>&#8702; Scalable and reliable backend architecture</li>
+    </ul>
+
+    <h3 class="research_head">Ongoing Research</h3>
+    <div class="project">
+        <h2>Predictive Autoscaling in Kubernetes Using Machine Learning</h2>
+        <p class="meta">Md Habibur Rahman (lead author) &middot; May 2025 to present &middot; <span class="status">Manuscript in preparation</span></p>
+        <p>Kubernetes scales pods only after demand has already gone up, which causes missed requests and
+            wasted resources. This work predicts demand ahead of time and scales before the load arrives.</p>
+        <ul>
+            <li>Built forecasting models (ARIMA, Holt Winters, Prophet, Random Forest, XGBoost and LSTM) on real
+                serverless traces from Azure Functions (2019) and Huawei Cloud (2025), 100 functions in total.
+                The Random Forest model beat the naive baseline on 74 to 80% of functions.</li>
+            <li>Built an autoscaling simulator to compare a predictive policy with HPA, KEDA and VPA. The
+                predictive policy missed 2.3 to 4.3 times fewer requests than HPA at 3 to 6% lower cost (p &lt; 0.001).</li>
+            <li>Set up a Kubernetes testbed with Helm, Prometheus and KEDA and measured a KEDA reaction time of
+                about 53 seconds. Validation of the policies on the testbed is in progress.</li>
+        </ul>
+        <p class="language">Python, scikit-learn, XGBoost, Kubernetes, KEDA, Prometheus, Helm</p>
+    </div>
+
+    <h3 class="research_head">Papers</h3>
+    <div class="project">
+        <h2>A Hybrid Spatio Temporal Framework for Flood Mapping and Prediction in Southeast Bangladesh Using Sentinel 1 SAR Data and Historical Meteorological Forecasting</h2>
+        <p class="meta">Md Ramim Hossain, Trishna Podder, Shirina Akter, Anjon Kumar Roy, Mayin Uddin Jubaid, <b>Md Habibur Rahman</b>, Ahsan Kabir, Md Abir Hossain, Md Ziaur Rahman Khan, Tariqul Islam</p>
+        <p class="meta">Conference paper &middot; IMIAC 2027 &middot; <span class="status">Under review</span></p>
+        <p>Floods cause heavy loss of life and property in Bangladesh, especially in Feni, Comilla and
+            Noakhali. This work joins satellite data and machine learning in one framework. A CNN detects
+            flooded areas in Sentinel 1 SAR images, and an LSTM network predicts future floods from past
+            rainfall and temperature data.</p>
+        <ul>
+            <li>The flood data was highly imbalanced (92.7% non flood). Using class weighted loss and
+                oversampling the flood class, the CNN reached a balanced accuracy of 78.5%.</li>
+            <li>The LSTM model reached 86.67% accuracy in forecasting floods from historical data.</li>
+        </ul>
+        <p class="language">CNN, LSTM, Sentinel 1 SAR, time series forecasting</p>
+    </div>
+
+    <h3 class="research_head">Academic Project</h3>
+    <div class="project">
+        <h2><a href="https://github.com/hbrawnak/vehicle-requisition-management-system" target="_blank">Web Based Vehicle Requisition Management System</a></h2>
+        <p class="meta">Master in Information Technology, Jahangirnagar University &middot; Supervised by Prof. M. Shamim Kaiser</p>
+        <p class="language">PHP, PostgreSQL, Redis, RabbitMQ, Docker, Nginx, JMeter</p>
+        <ul>
+            <li>Many institutions still manage vehicle requests through paper forms and emails, which leads to delays
+                and poor record keeping. This project built a web based system that handles the full process, from
+                request to approval, invoice and payment, in one place.</li>
+            <li>Designed the database schema, approval workflow and REST API layer from scratch. Foreign key rules
+                keep data consistent across the Users, Requisitions, Invoices and Payments tables.</li>
+            <li>Added role based access for users and admins, PDF invoice generation and online payment through
+                the SSLCommerz gateway.</li>
+            <li>Used Redis for caching and sessions, and RabbitMQ to send email notifications and payment updates
+                in the background, so the main request stays fast.</li>
+            <li>Ran the system with Docker and Nginx, and tested it with unit tests, integration tests and
+                Apache JMeter under concurrent load.</li>
+        </ul>
+    </div>
+
+    <h3 class="research_head">Researcher Profile</h3>
+    <div class="contact">
+        <ul>
+            <li><i class="fas fa-id-badge"></i>
+                <a href="https://orcid.org/0009-0001-3604-6102" target="_blank">ORCID 0009-0001-3604-6102</a></li>
+            <li><i class="fab fa-github"></i>
+                <a href="https://github.com/hbrawnak" target="_blank">GitHub</a></li>
+        </ul>
+    </div>
+</section>
+
+<footer>
+    <ul>
+        <li><a href="https://linkedin.com/in/hbrawnak/" target="_blank"><i class="fab fa-linkedin"></i></a></li>
+        <li><a href="https://github.com/hbrawnak" target="_blank"><i class="fab fa-github"></i></a></li>
+        <li><a href="https://twitter.com/hbrawnak" target="_blank"><i class="fab fa-twitter"></i></a></li>
+        <li><a href="https://medium.com/@hbrawnak" target="_blank"><i class="fab fa-medium"></i></a></li>
+        <li><a href="https://www.xing.com/profile/MdHabibur_Rahman12/" target="_blank"><i class="fab fa-xing"></i></a></li>
+    </ul>
+</footer>
+</body>
+</html>
+
