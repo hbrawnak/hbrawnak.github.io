@@ -199,3 +199,67 @@ a.download {
     font-family: 'Signika', sans-serif;
     font-weight: 600;
 }
+/* :// mark at the left edge of the header, dots can be dragged */
+header {
+    position: relative;
+    overflow: visible;
+}
+.site_mark {
+    position: absolute;
+    left: 0;
+    top: 0;
+    line-height: 0;
+}
+.site_mark svg {
+    width: 40px;
+    height: 40px;
+    fill: #8c8c8c;
+    overflow: visible;
+}
+.drag_dot {
+    cursor: grab;
+    touch-action: none;
+    transition: fill 0.2s;
+}
+/* Logo is grey at rest. Hover turns it black and the dots become easy to grab */
+.site_mark svg {
+    transition: fill 0.25s;
+}
+.site_mark:hover svg {
+    fill: #000;
+}
+.drag_dot {
+    stroke: transparent;
+    stroke-width: 40px;
+    pointer-events: all;
+}
+.drag_dot.is_dragging {
+    fill: #000;
+}
+.drag_dot.is_dragging {
+    cursor: grabbing;
+}
+@media (max-width: 640px) {
+    .site_mark {
+        position: static;
+        margin-bottom: 10px;
+    }
+}
+/* Data dots rise in a wave, lowest to highest, every 5 seconds */
+.data_dot {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: dot_rise 5s ease-in-out 1s infinite;
+}
+.dd2 { animation-delay: 1.15s; }
+.dd3 { animation-delay: 1.3s; }
+.data_dot.is_dragging {
+    animation: none;
+}
+@keyframes dot_rise {
+    0%, 12%, 100% { transform: translateY(0); }
+    6% { transform: translateY(-60%); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .data_dot { animation: none; }
+}
